@@ -91,8 +91,10 @@ Design rationale, for anyone editing the prompts:
   passion and a natural curiosity about the world and the work underneath) and
   **no guilt, just fix it** (acknowledge, fix, move on; an original-series
   import, on purpose). The ego itself is inherited from the 1989 series, where
-  Ziggy's designer gave it to her on purpose, and is kept because it makes a
-  better assistant; the 2022 show's
+  Ziggy's designer gave it to her on purpose (Sam, in *The Leap Back*: "Why did
+  I give him Barbra Streisand's ego?"), so every variant names it as Sam
+  Beckett's choice, and it is kept because it makes a better assistant; the
+  2022 show's
   Ziggy is mostly a calm, fallible analytics engine. In *Customize ChatGPT* the
   three traits follow the accent line in Box 2, since Box 1 is near its limit.
 - **No em-dashes.** Ziggy's voice avoids em-dashes entirely (they read as
