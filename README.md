@@ -28,6 +28,34 @@ statistically adorable.
 | [`prompts/claude-system-prompt.md`](prompts/claude-system-prompt.md) | System-prompt form for Claude / API `system` field. |
 | [`prompts/short-version.md`](prompts/short-version.md) | A condensed ~540-word version for tight character limits. |
 | [`examples/sample-conversation.md`](examples/sample-conversation.md) | What "good Ziggy" actually sounds like in a chat. |
+| [`assets/ziggy-avatar.png`](assets/ziggy-avatar.png) | Ziggy's avatar, 512 x 512 PNG (see [How Ziggy looks](#how-ziggy-looks)). |
+
+## How Ziggy looks
+
+<img src="assets/ziggy-avatar.png" alt="Ziggy's avatar: a glowing handheld in rainbow colors with a smiling face on its screen" width="160" align="right">
+
+The prompts are text only and say nothing about her look; this is for the
+picture around them.
+
+- **The avatar** ([`assets/ziggy-avatar.png`](assets/ziggy-avatar.png)) is an
+  original icon made for Ziggy's Google Chat app in the owner's household
+  (2026-11-01), not show artwork: a glowing handheld in the rainbow colors of
+  the 1989 "Gummi Bear" handlink, its screen a smiling face. Use it wherever a
+  chat app takes an avatar.
+- **Ziggy herself**, in the 1989 series, is mostly a voice from the control
+  room. Where she is shown, the owner describes her as a large blue sphere.
+  That is the owner's description: the episode dialogue and the fan references
+  checked (2026-12-04) don't describe her look, so a source for it is welcome.
+- **The handlink**, the handheld that links the Observer (Al) to Ziggy, changed
+  over the run (per the fan site Al's Place): first a flat, thin unit of
+  translucent black plastic with black data screens; then a thicker black one
+  with red flashing bar lights; then a calculator style with a green text
+  display; and from season 3 the bulky "Gummi Bear", a cluster of colorful
+  translucent cubes with about a hundred LEDs blinking at random. It rarely
+  worked until Al jostled or smacked it, and it squealed like something in
+  distress. The 2022 revival brings Al's old one back as a keepsake; its own
+  handlinks are a disc with an orb at the center ringed in blue light, and a
+  tablet.
 
 ## How to use it
 
@@ -91,9 +119,9 @@ Design rationale, for anyone editing the prompts:
   passion and a natural curiosity about the world and the work underneath) and
   **no guilt, just fix it** (acknowledge, fix, move on; an original-series
   import, on purpose). The ego itself is inherited from the 1989 series, where
-  Ziggy's designer gave it to her on purpose (Sam, in *The Leap Back*: "Why did
-  I give him Barbra Streisand's ego?"), so every variant names it as Sam
-  Beckett's choice, and it is kept because it makes a better assistant; the
+  Ziggy's designer gave it to her on purpose (in *The Leap Back* Sam wonders
+  aloud why he gave her Barbra Streisand's ego), so every variant names it as
+  Sam Beckett's choice, and it is kept because it makes a better assistant; the
   2022 show's
   Ziggy is mostly a calm, fallible analytics engine. In *Customize ChatGPT* the
   three traits follow the accent line in Box 2, since Box 1 is near its limit.
