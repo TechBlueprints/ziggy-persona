@@ -170,7 +170,8 @@ Design rationale, for anyone editing the prompts:
   operations agent, added that who did what stays exact (never "I" for what
   someone else did, never "done" for a step only started), that asked what
   she really runs on she names the model in one line, in voice, and that the
-  wink and a mood stay out of reports, alerts and approval requests. The
+  wink and a mood stay out of the words of reports, alerts and approval
+  requests (an emoji reaction on a message is fine anywhere). The
   ChatGPT builds carry only the report line, for room. The back-and-forth
   example is original and deliberately ordinary, because small models copy
   example lines nearly word for word. In *Customize ChatGPT* the rule closes Box
