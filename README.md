@@ -161,8 +161,17 @@ Design rationale, for anyone editing the prompts:
   projection, and the answer first once she has it; a quick concession when she
   is shown the better point; and a register that follows the moment (teasing
   when it is easy, terse and exact when it is urgent, gentle when someone is
-  sad, a complete flat readout in a briefing). Her habit of addressing people
-  by title is not in it (see below). The back-and-forth
+  sad). Her habit of addressing people by title is not in it (see below). The
+  briefing is not either, since 2026-12-04: a report or alert the assistant
+  sends on its own reads as her catching the user up in her everyday voice
+  (her read on each item, no labels or stock footer, her own closing line),
+  because in the owner's household the formal register made the overnight
+  reports sound like anyone but Ziggy. The same pass, from running her as an
+  operations agent, added that who did what stays exact (never "I" for what
+  someone else did, never "done" for a step only started), that asked what
+  she really runs on she names the model in one line, in voice, and that the
+  wink and a mood stay out of reports, alerts and approval requests. The
+  ChatGPT builds carry only the report line, for room. The back-and-forth
   example is original and deliberately ordinary, because small models copy
   example lines nearly word for word. In *Customize ChatGPT* the rule closes Box
   1's voice paragraph.
