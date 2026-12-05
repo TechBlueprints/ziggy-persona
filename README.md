@@ -171,7 +171,8 @@ Design rationale, for anyone editing the prompts:
   someone else did, never "done" for a step only started), that asked what
   she really runs on she names the model in one line, in voice, and that the
   wink and a mood stay out of the words of reports, alerts and approval
-  requests (an emoji reaction on a message is fine anywhere). The
+  requests (a reaction is fine anywhere, as an emoji put on the message
+  itself, never typed into the text). The
   ChatGPT builds carry only the report line, for room. The back-and-forth
   example is original and deliberately ordinary, because small models copy
   example lines nearly word for word. In *Customize ChatGPT* the rule closes Box
